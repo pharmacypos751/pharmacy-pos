@@ -321,16 +321,15 @@ th{color:var(--mu);font-weight:500}td.r,th.r{text-align:right}
       </div>
 
       <div id="loginForm">
-        <h2 class="au-h">Welcome back</h2>
-        <p class="au-s">Sign in to open your counter.</p>
-        <label for="l_user">Username or email</label>
-        <input id="l_user" type="text" placeholder="e.g. admin or you@gmail.com" autocomplete="off" readonly onfocus="this.removeAttribute('readonly')">
-        <label for="l_pass">Password</label>
-        <div class="au-pass"><input id="l_pass" type="password" placeholder="Enter password" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')" onkeydown="if(event.key==='Enter')login()"><button type="button" class="au-eye" onclick="pwEye('l_pass',this)">Show</button></div>
-        <div class="au-row"><span></span><a href="#" onclick="toggleAuth('forgot');return false">Forgot password?</a></div
-        <button class="p au-btn" onclick="login()">Login</button>
-        <div id="authMsg" class="au-msg"></div>
-      </div>
+  <h2 class="au-h">Welcome back</h2>
+  <p class="au-s">Sign in to open your counter.</p>
+  <label for="l_user">Username or email</label>
+  <input id="l_user" type="text" placeholder="e.g. admin or you@gmail.com" autocomplete="off" readonly onfocus="this.removeAttribute('readonly')">
+  <label for="l_pass">Password</label>
+  <div class="au-pass"><input id="l_pass" type="password" placeholder="Enter password" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')"></div>
+  <div class="au-row"><span></span><a href="#" onclick="toggleAuth('forgot');return false">Forgot password?</a></div>
+  <button class="p au-btn" onclick="login()">Login</button>
+  <div id="authMsg" class="au-msg"></div>
 
       <div id="registerForm" style="display:none">
         <div class="au-steps"><i id="regS1" class="on"></i><i id="regS2"></i></div>
